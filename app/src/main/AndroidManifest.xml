@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.assignment">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application
+        android:name=".NotificationApplication"
+        android:allowBackup="true"
+        android:icon="@drawable/coins"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/coins"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".chichu.FileGhiChu" android:exported="false"/>
+        <activity android:name=".chichu.GhiChuEditer" android:exported="false"/>
+        <activity android:name=".Datlaimatkhaubanggmail" android:exported="false"/>
+        <activity android:name=".Capnhatthongtinnguoidung" android:exported="false"/>
+
+        <service
+            android:name=".Mes.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity 
+            android:name=".IntroLoadingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" android:exported="false"/>
+        <activity android:name=".DangKiActivity" android:exported="false"/>
+        <activity android:name=".Dangnhap" android:exported="false"/>
+        <activity android:name=".gioithieu" android:exported="false"/>
+        <activity android:name=".doimk" android:exported="false"/>
+    </application>
+
+</manifest>
