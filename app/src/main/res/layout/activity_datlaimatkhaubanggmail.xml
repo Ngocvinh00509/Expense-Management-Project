@@ -76,6 +76,6 @@
             android:id="@+id/logofpt"
             android:layout_width="200dp"
             android:layout_height="80dp"
-            android:background="@drawable/logofpoly" />
+            android:background="@drawable/logofpt" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
